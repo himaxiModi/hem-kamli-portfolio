@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="en" class="static">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hem Kamli — Software Engineer</title>
+<meta name="description" content="Hem Kamli is a software engineer in Ahmedabad building backend systems, travel-supplier integrations and payment workflows with Node.js, NestJS, TypeScript and PostgreSQL.">
+<meta property="og:title" content="Hem Kamli — Software Engineer">
+<meta property="og:description" content="Backend systems behind the booking button: REST & GraphQL APIs, supplier integrations, payments.">
+<meta property="og:image" content="assets/hem-kamli.jpg">
+<meta name="theme-color" content="#08090d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2308090d'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='700' font-size='26' fill='%23F0B46C'%3EHK%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="env" aria-hidden="true">
+  <div class="env-glow env-glow--warm"></div>
+  <div class="env-glow env-glow--rose"></div>
+  <div class="env-glow env-glow--cool"></div>
+  <div class="env-spot"></div>
+  <div class="grain"></div>
+</div>
+<div class="cursor" aria-hidden="true"><i></i></div>
+
+<header class="nav">
+  <a href="#top" class="brand" data-link><span class="brand-mark">HK</span><span class="brand-name">Hem Kamli</span></a>
+  <nav class="nav-links" aria-label="Sections">
+    <a href="#about" data-link>About</a>
+    <a href="#work" data-link>Experience</a>
+    <a href="#projects" data-link>Projects</a>
+    <a href="#builds" data-link>Live builds</a>
+    <a href="#stack" data-link>Stack</a>
+    <a href="#contact" data-link>Contact</a>
+  </nav>
+  <a class="btn btn--ghost nav-cta" href="assets/Hem_Kamli_Resume.pdf" download>Résumé <span aria-hidden="true">↓</span></a>
+  <div class="progress" aria-hidden="true"><i></i></div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="hero-stage">
+      <div class="hero-backdrop" aria-hidden="true"><span>HEM</span><span>KAMLI</span></div>
+      <div class="floor" aria-hidden="true"></div>
+      <div class="floor-spill" aria-hidden="true"></div>
+
+      <div class="rig">
+        <div class="rig-scroll">
+          <div class="rig-tilt">
+            <div class="device device--hero" data-slabs="8">
+              <div class="device-face">
+                <div class="chrome">
+                  <span class="dots"><i></i><i></i><i></i></span>
+                  <span class="url mono">hemkamli.dev</span>
+                  <span class="chrome-end mono">● open to work</span>
+                </div>
+                <div class="hs">
+                  <div class="hs-copy">
+                    <p class="hs-eyebrow mono"><span class="pulse"></span>Hem Kamli · Software Engineer · Ahmedabad</p>
+                    <h1 class="hs-title">
+                      <span class="ln"><span>I build the systems</span></span>
+                      <span class="ln"><span>behind the <em>booking</em></span></span>
+                      <span class="ln"><span>button.</span></span>
+                    </h1>
+                    <p class="hs-sub">2.5 years shipping REST &amp; GraphQL APIs, travel-supplier integrations and payment workflows with Node.js, NestJS and PostgreSQL.</p>
+                    <div class="hs-actions">
+                      <a class="btn btn--solid" href="#projects" data-link data-magnetic>See the work <span aria-hidden="true">→</span></a>
+                      <a class="btn btn--ghost" href="#contact" data-link data-magnetic>Get in touch</a>
+                    </div>
+                    <dl class="hs-stats">
+                      <div><dt>2.5<small>yrs</small></dt><dd>in production</dd></div>
+                      <div><dt>&lt;200<small>ms</small></dt><dd>p95 booking APIs</dd></div>
+                      <div><dt>4</dt><dd>supplier APIs</dd></div>
+                    </dl>
+                  </div>
+                  <figure class="hs-portrait">
+                    <img src="assets/hem-kamli.jpg" alt="Portrait of Hem Kamli" width="848" height="920">
+                    <figcaption class="mono">Ahmedabad, IN</figcaption>
+                  </figure>
+                </div>
+                <div class="glare"></div>
+              </div>
+            </div>
+
+            <div class="chip c1"><span class="mono">GET /v1/search</span><b>200 · p95 &lt; 200ms</b></div>
+            <div class="chip c2"><span class="mono">stripe.webhook</span><b>idempotent <em>✓</em></b></div>
+            <div class="chip c3"><span class="mono">suppliers</span><b class="chip-flow"><span>HotelBeds</span><i aria-hidden="true">⇄</i><span>PKFare</span><i aria-hidden="true">⇄</i><span>Mystifly</span><i aria-hidden="true">⇄</i><span>FTD</span></b></div>
+            <div class="chip c4"><span class="mono">bullmq · email-bulk</span><span class="chip-bar"><i></i></span></div>
+            <div class="chip c5"><span class="dot"></span><b>100K+ inventory items</b></div>
+          </div>
+        </div>
+      </div>
+      <div class="floor-shadow" aria-hidden="true"></div>
+
+      <div class="hero-meta">
+        <span class="mono scroll-cue"><i></i>Scroll to enter</span>
+        <span class="mono">23.02° N · 72.57° E — Ahmedabad</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="about scene" id="about">
+    <div class="about-inner">
+      <div class="about-copy">
+        <p class="mono eyebrow"><span>01</span> About</p>
+        <p class="statement" data-split>I'm a software engineer in Ahmedabad who spends most days on the backend — supplier integrations, payment flows and the queries in between. I care about APIs that stay fast at peak, payments that never charge twice, and code the next engineer can read. Claude and Cursor help me move faster on debugging, testing and refactors, without lowering the bar.</p>
+      </div>
+      <div class="cluster-stage" aria-label="Key numbers">
+        <div class="cluster">
+          <div class="metric" style="--l:0%;--t:0%" data-z="60"><b>2.5<small>yrs</small></b><span>building production web apps</span></div>
+          <div class="metric metric--warm" style="--l:53%;--t:3%" data-z="140"><b>&lt;200<small>ms</small></b><span>p95 on booking APIs under peak load</span></div>
+          <div class="metric" style="--l:0%;--t:35%" data-z="-30"><b>100K+</b><span>inventory items behind the booking flows</span></div>
+          <div class="metric" style="--l:53%;--t:38%" data-z="40"><b>~25%</b><span>faster responses after Postgres tuning</span></div>
+          <div class="metric metric--cool" style="--l:0%;--t:70%" data-z="100"><b>4</b><span>global travel supplier APIs integrated</span></div>
+          <div class="metric" style="--l:53%;--t:73%" data-z="-50"><b>~40%</b><span>less time to onboard a new supplier</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RIBBONS ============ -->
+  <section class="ribbons" aria-label="Integrations and tools">
+    <div class="ribbon ribbon--a"><div class="ribbon-track">
+      <span>HotelBeds</span><span>PKFare</span><span>Mystifly</span><span>FTD</span><span>TBO</span><span>CoreFare</span><span>Amadeus</span><span>Stripe</span><span>Spreedly</span>
+      <span>HotelBeds</span><span>PKFare</span><span>Mystifly</span><span>FTD</span><span>TBO</span><span>CoreFare</span><span>Amadeus</span><span>Stripe</span><span>Spreedly</span>
+    </div></div>
+    <div class="ribbon ribbon--b"><div class="ribbon-track">
+      <span>Node.js</span><span>NestJS</span><span>TypeScript</span><span>PostgreSQL</span><span>Redis</span><span>GraphQL</span><span>AWS</span><span>Docker</span><span>RabbitMQ</span>
+      <span>Node.js</span><span>NestJS</span><span>TypeScript</span><span>PostgreSQL</span><span>Redis</span><span>GraphQL</span><span>AWS</span><span>Docker</span><span>RabbitMQ</span>
+    </div></div>
+  </section>
+
+  <!-- ============ EXPERIENCE CORRIDOR ============ -->
+  <section class="work scene" id="work">
+    <div class="work-head">
+      <p class="mono eyebrow"><span>02</span> Experience</p>
+      <h2 class="sec-title">Walking forward <em>in time.</em></h2>
+    </div>
+    <div class="work-year" aria-hidden="true"><span>2020</span></div>
+    <div class="corridor-stage">
+      <div class="corridor-floor" aria-hidden="true"></div>
+      <div class="corridor">
+
+        <article class="slab-card" data-year="2020">
+          <div class="slab-face">
+            <div class="slab-top mono"><span>Education</span><span>09/2020 — 04/2024</span></div>
+            <h3>B.Tech, Computer Science &amp; Engineering</h3>
+            <p class="slab-org">Ganpat University</p>
+            <p class="slab-note">Specialisation in <strong>Cloud-Based Applications with IBM</strong> — where the interest in how systems run in production started.</p>
+          </div>
+        </article>
+
+        <article class="slab-card" data-year="2024">
+          <div class="slab-face">
+            <div class="slab-top mono"><span>Software Developer Intern</span><span>01/2024 — 06/2024</span></div>
+            <h3>OneClick IT Consultancy</h3>
+            <p class="slab-org">Ahmedabad, Gujarat</p>
+            <ul>
+              <li>Built flight price extraction pipelines with <strong>Crawlee</strong> and <strong>Playwright</strong> for travel data analysis.</li>
+              <li>Built backend services in <strong>Node.js</strong> and <strong>MySQL</strong> for data processing workflows.</li>
+              <li>Contributed to frontend integration, API consumption and validation workflows.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="slab-card slab-card--main" data-year="2026">
+          <div class="slab-face">
+            <div class="slab-top mono"><span>Software Engineer</span><span>07/2024 — 10/2026</span></div>
+            <h3>OneClick IT Consultancy</h3>
+            <p class="slab-org">Ahmedabad, Gujarat</p>
+            <ul>
+              <li>Owned backend REST APIs for booking flows over <strong>100K+ inventory items</strong>, holding <strong>&lt;200ms p95</strong> under peak load.</li>
+              <li>Integrated <strong>4 global supplier APIs</strong> (HotelBeds, PKFare, Mystifly, FTD) — real-time search, supplier onboarding <strong>~40% faster</strong>.</li>
+              <li>Built secure <strong>Stripe</strong> payments via Spreedly: recurring billing, digital wallets, webhooks and failure recovery.</li>
+              <li>Tuned PostgreSQL queries, indexing and caching — API responses <strong>~25% faster</strong>.</li>
+              <li>Improved frontend load times with SSR, static generation, memoisation and leaner data fetching.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS RING ============ -->
+  <section class="projects scene" id="projects">
+    <div class="projects-pin">
+      <div class="proj-side">
+        <p class="mono eyebrow"><span>03</span> Selected projects</p>
+        <h2 class="sec-title">Systems I've <em>built</em> and shipped.</h2>
+
+        <div class="proj-info">
+          <article class="proj-detail is-active">
+            <h3>B2C OTA Platform</h3>
+            <p>Backend for an online travel agency — live hotel and flight inventory from HotelBeds, Mystifly and PKFARE, queried through GraphQL and paid for through Stripe.</p>
+            <ul>
+              <li>Idempotent payments, webhook processing and failure recovery — no duplicate charges.</li>
+              <li>GraphQL APIs over high-volume inventory and pricing data.</li>
+              <li>Prometheus + Grafana to chase bottlenecks in production.</li>
+            </ul>
+            <p class="tags mono">Node.js · React · TypeScript · GraphQL · PostgreSQL · Stripe</p>
+          </article>
+          <article class="proj-detail">
+            <h3>Bulk Email Microservice</h3>
+            <p>A queue-based service for high-volume email: the API enqueues, Dockerized workers drain in parallel and scale out horizontally at peak.</p>
+            <ul>
+              <li>Distributed queue on Redis + BullMQ with concurrent workers.</li>
+              <li>Docker Compose runs API, workers and Redis in local and staging.</li>
+              <li>Structured Pino logging and error tracking for production debugging.</li>
+            </ul>
+            <p class="tags mono">Node.js · Express · Redis · BullMQ · Docker · Pino</p>
+          </article>
+          <article class="proj-detail">
+            <h3>VBC — Social Media Platform</h3>
+            <p>Backend for a social network: profiles, posts, connections and personalised feeds, with real-time chat and notifications.</p>
+            <ul>
+              <li>WebSocket messaging and notifications with low-latency delivery.</li>
+              <li>Auth, access control and S3 media storage for user content.</li>
+              <li>Faster APIs for content-heavy feed pages.</li>
+            </ul>
+            <p class="tags mono">NestJS · Next.js · TypeScript · MongoDB · Socket.IO · AWS</p>
+          </article>
+          <article class="proj-detail">
+            <h3>B2B Flight Booking</h3>
+            <p>Agent-facing booking microservices — search, availability, pricing and booking across TBO, CoreFare, PKFARE and Amadeus.</p>
+            <ul>
+              <li>Request/response mapping and error handling across four supplier APIs.</li>
+              <li>Production troubleshooting with AWS, Prometheus and Grafana.</li>
+              <li>Releases through CI/CD pipelines.</li>
+            </ul>
+            <p class="tags mono">Node.js · NestJS · Microservices · Redis · PostgreSQL</p>
+          </article>
+        </div>
+        <div class="proj-count mono"><span class="pc-cur">01</span><span class="pc-line"><i></i></span><span>04</span></div>
+      </div>
+
+      <div class="ring-stage">
+        <div class="ring">
+          <!-- 1 OTA -->
+          <div class="panel" data-slabs="6">
+            <div class="panel-face">
+              <div class="chrome"><span class="dots"><i></i><i></i><i></i></span><span class="url mono">ota / search</span></div>
+              <div class="ui ui-ota">
+                <div class="ota-search">
+                  <div><small>From</small>AMD</div><div><small>To</small>DXB</div><div><small>Depart</small>12 Jan</div><div><small>Travellers</small>2 adults</div><button tabindex="-1">Search</button>
+                </div>
+                <div class="ota-tabs mono"><span class="on">Flights</span><span>Hotels</span><span class="ota-meta">48 results · 3 suppliers</span></div>
+                <div class="ota-row"><span class="ota-air">EK</span><span class="ota-time">07:40 <i></i> 10:05</span><span class="ota-sup mono">Mystifly</span><b>₹18,420</b></div>
+                <div class="ota-row best"><span class="ota-air">6E</span><span class="ota-time">09:15 <i></i> 11:30</span><span class="ota-sup mono">PKFare</span><b>₹16,990</b></div>
+                <div class="ota-row"><span class="ota-air">H</span><span class="ota-time">Marina Suites ★★★★</span><span class="ota-sup mono">HotelBeds</span><b>₹9,300</b></div>
+                <div class="ota-pay mono"><span class="ok">●</span> payment_intent.succeeded <span>idempotency-key ✓</span></div>
+              </div>
+              <div class="panel-dim"></div><div class="glare"></div>
+            </div>
+          </div>
+          <!-- 2 Queue -->
+          <div class="panel" data-slabs="6">
+            <div class="panel-face">
+              <div class="chrome"><span class="dots"><i></i><i></i><i></i></span><span class="url mono">queues / email-bulk</span></div>
+              <div class="ui ui-q">
+                <div class="q-stats">
+                  <div><small>Waiting</small><b>12,480</b></div><div><small>Active</small><b>64</b></div><div><small>Completed</small><b>1.2M</b></div><div><small>Failed</small><b class="warn">0.02%</b></div>
+                </div>
+                <div class="q-main">
+                  <div class="q-chart"><i style="--h:40%"></i><i style="--h:55%"></i><i style="--h:48%"></i><i style="--h:70%"></i><i style="--h:62%"></i><i style="--h:85%"></i><i style="--h:78%"></i><i style="--h:92%"></i><i style="--h:66%"></i><i style="--h:74%"></i><i style="--h:88%"></i><i style="--h:95%"></i></div>
+                  <div class="q-workers mono">
+                    <div><span>worker-01</span><em style="--d:0s"></em></div>
+                    <div><span>worker-02</span><em style="--d:-.7s"></em></div>
+                    <div><span>worker-03</span><em style="--d:-1.4s"></em></div>
+                    <div><span>worker-04</span><em style="--d:-2.1s"></em></div>
+                  </div>
+                </div>
+                <div class="q-log mono">
+                  <p><span>{"level":30,</span> "msg":"job completed", "queue":"email-bulk"}</p>
+                  <p><span>{"level":30,</span> "msg":"worker scaled", "replicas":4}</p>
+                </div>
+              </div>
+              <div class="panel-dim"></div><div class="glare"></div>
+            </div>
+          </div>
+          <!-- 3 Social -->
+          <div class="panel" data-slabs="6">
+            <div class="panel-face">
+              <div class="chrome"><span class="dots"><i></i><i></i><i></i></span><span class="url mono">vbc / feed</span></div>
+              <div class="ui ui-s">
+                <div class="s-feed">
+                  <div class="s-post">
+                    <div class="s-user"><i></i><span><b>Riya Shah</b><small>2m · Product designer</small></span></div>
+                    <div class="s-media"></div>
+                    <div class="s-acts mono"><span>♥ 248</span><span>💬 32</span><span>↗ Share</span></div>
+                  </div>
+                </div>
+                <div class="s-chat">
+                  <p class="mono s-h">Messages</p>
+                  <div class="b in">Is the deploy done?</div>
+                  <div class="b out">Yes — live on prod 🚀</div>
+                  <div class="b in typing"><i></i><i></i><i></i></div>
+                  <div class="s-toast"><span class="ping"></span>New connection request</div>
+                </div>
+              </div>
+              <div class="panel-dim"></div><div class="glare"></div>
+            </div>
+          </div>
+          <!-- 4 B2B -->
+          <div class="panel" data-slabs="6">
+            <div class="panel-face">
+              <div class="chrome"><span class="dots"><i></i><i></i><i></i></span><span class="url mono">agent / fares</span></div>
+              <div class="ui ui-b">
+                <div class="b-filters mono"><span class="on">BOM → LHR</span><span>Economy</span><span>Refundable</span><span>Sort: price</span></div>
+                <table class="b-grid mono">
+                  <thead><tr><th>Flight</th><th>TBO</th><th>CoreFare</th><th>PKFARE</th><th>Amadeus</th></tr></thead>
+                  <tbody>
+                    <tr><td>AI 131</td><td>₹52.4k</td><td class="best">₹49.9k</td><td>₹51.2k</td><td>₹53.0k</td></tr>
+                    <tr><td>BA 138</td><td>₹61.0k</td><td>₹60.2k</td><td>₹62.7k</td><td class="best">₹58.8k</td></tr>
+                    <tr><td>VS 355</td><td class="best">₹55.1k</td><td>₹56.4k</td><td>—</td><td>₹57.2k</td></tr>
+                    <tr><td>EK 501</td><td>₹47.6k</td><td>₹48.3k</td><td class="best">₹46.9k</td><td>₹49.0k</td></tr>
+                  </tbody>
+                </table>
+                <div class="b-foot mono"><span><i class="g"></i>4 suppliers healthy</span><span>cache: redis · hit</span></div>
+              </div>
+              <div class="panel-dim"></div><div class="glare"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LIVE BUILDS (cover-flow) ============ -->
+  <section class="builds scene" id="builds">
+    <div class="builds-pin">
+      <div class="builds-head">
+        <p class="mono eyebrow"><span>04</span> Live builds</p>
+        <h2 class="sec-title">Websites for <em>local</em> businesses.</h2>
+        <p class="builds-sub">Concept sites I designed and built for small businesses — mobile-first, fast, and live on Vercel. Hover a site to scroll through it, or open the live version.</p>
+      </div>
+      <div class="builds-stage">
+        <div class="builds-track">
+          <a class="build" href="https://doghouse-grooming-salon.vercel.app/" target="_blank" rel="noopener" style="--tint:#c98a5a">
+            <div class="build-win">
+              <div class="chrome"><span class="dots"><i></i><i></i><i></i></span><span class="url mono">doghouse-grooming-salon.vercel.app</span></div>
+              <div class="build-shot"><img src="assets/work/doghouse.webp" alt="The Doghouse Grooming Salon homepage" loading="lazy"></div>
+            </div>
+            <div class="build-meta"><div><h3>The Doghouse</h3><p>Dog grooming · Indianapolis, IN</p></div><span class="build-go">Visit ↗</span></div>
+          </a>
+          <a class="build" href="https://fresh-flowers-land.vercel.app/" target="_blank" rel="noopener" style="--tint:#d2455b">
+            <div class="build-win">
+              <div class="chrome"><span class="dots"><i></i><i></i><i></i></span><span class="url mono">fresh-flowers-land.vercel.app</span></div>
+              <div class="build-shot"><img src="assets/work/flowers.webp" alt="Fresh Flowers Land homepage" loading="lazy"></div>
+            </div>
+            <div class="build-meta"><div><h3>Fresh Flowers Land</h3><p>Flower &amp; gift shop · Dubai</p></div><span class="build-go">Visit ↗</span></div>
+          </a>
+          <a class="build" href="https://sweet-grace-heavenly-cakes-mauve.vercel.app/" target="_blank" rel="noopener" style="--tint:#9b6bd6">
+            <div class="build-win">
+              <div class="chrome"><span class="dots"><i></i><i></i><i></i></span><span class="url mono">sweet-grace-heavenly-cakes.vercel.app</span></div>
+              <div class="build-shot"><img src="assets/work/sweetgrace.webp" alt="Sweet Grace Heavenly Cakes homepage" loading="lazy"></div>
+            </div>
+            <div class="build-meta"><div><h3>Sweet Grace</h3><p>Dominican cakes · Lawrence, MA</p></div><span class="build-go">Visit ↗</span></div>
+          </a>
+          <a class="build" href="https://mr-dubai-photographer.vercel.app/" target="_blank" rel="noopener" style="--tint:#8fa7c9">
+            <div class="build-win">
+              <div class="chrome"><span class="dots"><i></i><i></i><i></i></span><span class="url mono">mr-dubai-photographer.vercel.app</span></div>
+              <div class="build-shot"><img src="assets/work/photographer.webp" alt="Mr. Dubai Photographer homepage" loading="lazy"></div>
+            </div>
+            <div class="build-meta"><div><h3>Mr. Dubai Photographer</h3><p>Photography studio · Dubai</p></div><span class="build-go">Visit ↗</span></div>
+          </a>
+          <a class="build" href="https://amys-cakery.vercel.app/" target="_blank" rel="noopener" style="--tint:#e0457b">
+            <div class="build-win">
+              <div class="chrome"><span class="dots"><i></i><i></i><i></i></span><span class="url mono">amys-cakery.vercel.app</span></div>
+              <div class="build-shot"><img src="assets/work/amys.webp" alt="Amy's Cakery homepage" loading="lazy"></div>
+            </div>
+            <div class="build-meta"><div><h3>Amy's Cakery</h3><p>Custom cakes · San Diego</p></div><span class="build-go">Visit ↗</span></div>
+          </a>
+        </div>
+      </div>
+      <div class="builds-progress" aria-hidden="true"><i></i></div>
+    </div>
+  </section>
+
+  <!-- ============ STACK KEYBOARD ============ -->
+  <section class="stack scene" id="stack">
+    <div class="stack-head">
+      <p class="mono eyebrow"><span>05</span> Stack</p>
+      <h2 class="sec-title">The toolkit, <em>within reach.</em></h2>
+      <ul class="kb-legend mono">
+        <li data-g="be">Backend</li><li data-g="fe">Frontend</li><li data-g="db">Databases</li><li data-g="ar">Architecture</li><li data-g="ops">Cloud &amp; DevOps</li><li data-g="mon">Monitoring</li><li data-g="ai">AI tools</li>
+      </ul>
+    </div>
+    <div class="kb-stage">
+      <div class="kb">
+        <div class="kb-plate">
+          <div class="kb-row">
+            <span class="key" data-g="be">Node.js</span><span class="key" data-g="be">NestJS</span><span class="key" data-g="be">Express</span><span class="key w2" data-g="be">TypeScript</span><span class="key" data-g="fe">React</span><span class="key" data-g="fe">Next.js</span><span class="key" data-g="fe">HTML</span><span class="key" data-g="fe">CSS</span>
+          </div>
+          <div class="kb-row">
+            <span class="key w2" data-g="db">PostgreSQL</span><span class="key" data-g="db">MySQL</span><span class="key" data-g="db">MongoDB</span><span class="key" data-g="db">Redis</span><span class="key" data-g="ar">REST</span><span class="key" data-g="ar">GraphQL</span><span class="key" data-g="ar">BullMQ</span>
+          </div>
+          <div class="kb-row">
+            <span class="key w2" data-g="ar">Microservices</span><span class="key" data-g="ar">RabbitMQ</span><span class="key w15" data-g="ar">WebSockets</span><span class="key" data-g="ar">Socket.IO</span><span class="key" data-g="ar">Stripe</span><span class="key w15" data-g="ar">Playwright</span>
+          </div>
+          <div class="kb-row">
+            <span class="key" data-g="ops">AWS</span><span class="key" data-g="ops">EC2</span><span class="key" data-g="ops">S3</span><span class="key" data-g="ops">RDS</span><span class="key" data-g="ops">IBM</span><span class="key" data-g="ops">Docker</span><span class="key" data-g="ops">Jenkins</span><span class="key" data-g="ops">Nginx</span><span class="key" data-g="ops">PM2</span>
+          </div>
+          <div class="kb-row">
+            <span class="key w15" data-g="mon">Prometheus</span><span class="key" data-g="mon">Grafana</span><span class="key w15" data-g="mon">CloudWatch</span><span class="key space" data-g="ai">Claude · Cursor — AI-assisted workflow</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CREDENTIALS ============ -->
+  <section class="creds scene" aria-labelledby="creds-title">
+    <div class="creds-head">
+      <p class="mono eyebrow"><span>06</span> Credentials</p>
+      <h2 class="sec-title" id="creds-title">Paper <em>trail.</em></h2>
+    </div>
+    <div class="cred-grid">
+      <div class="cred-fly"><article class="cred"><div class="foil"></div><p class="mono">Ganpat University · 2020–2024</p><h3>B.Tech in Computer Science &amp; Engineering</h3><p class="cred-sub">Cloud-Based Applications with IBM</p><span class="cred-seal">GU</span></article></div>
+      <div class="cred-fly"><article class="cred"><div class="foil"></div><p class="mono">AWS Academy</p><h3>Cloud Architecting</h3><p class="cred-sub">Certification</p><span class="cred-seal">AWS</span></article></div>
+      <div class="cred-fly"><article class="cred"><div class="foil"></div><p class="mono">AWS Academy</p><h3>Cloud Foundations</h3><p class="cred-sub">Certification</p><span class="cred-seal">AWS</span></article></div>
+      <div class="cred-fly"><article class="cred"><div class="foil"></div><p class="mono">Coursera</p><h3>IT Infrastructure and Emerging Trends</h3><p class="cred-sub">Certification</p><span class="cred-seal">C</span></article></div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact scene" id="contact">
+    <div class="contact-stage">
+      <div class="c-rig">
+        <div class="device device--contact" data-slabs="8">
+          <div class="device-face">
+            <div class="chrome"><span class="dots"><i></i><i></i><i></i></span><span class="url mono">hemkamli.dev / contact</span><span class="chrome-end mono">● open to work</span></div>
+            <div class="c-body">
+              <p class="mono eyebrow"><span>07</span> Contact</p>
+              <h2 class="c-title">Let's build what <em>ships</em> next.</h2>
+              <a class="c-mail" href="mailto:hemk2810@gmail.com">hemk2810@gmail.com</a>
+              <div class="c-actions">
+                <a class="btn btn--solid" href="mailto:hemk2810@gmail.com">Email me</a>
+                <a class="btn btn--ghost" href="https://linkedin.com/in/hem-kamli" target="_blank" rel="noopener">LinkedIn ↗</a>
+                <a class="btn btn--ghost" href="assets/Hem_Kamli_Resume.pdf" download>Résumé ↓</a>
+                <a class="btn btn--ghost" href="tel:+919054591731">+91 90545 91731</a>
+              </div>
+            </div>
+            <div class="glare"></div>
+          </div>
+        </div>
+      </div>
+      <div class="floor-shadow floor-shadow--c" aria-hidden="true"></div>
+    </div>
+    <footer class="foot mono">
+      <span>© 2026 Hem Kamli</span>
+      <span>Designed &amp; built in Ahmedabad</span>
+      <a href="#top" data-link>Back to top ↑</a>
+    </footer>
+  </section>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
